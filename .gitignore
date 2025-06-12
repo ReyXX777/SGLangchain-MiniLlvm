@@ -1,0 +1,38 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# IDE/editor config
+.vscode/
+.idea/
+
+# SVG or cast outputs (e.g., terminal animation)
+*.svg
+*.cast
+
+# UI files generated from Qt Designer (optional)
+*.ui.py
+
+# MacOS app bundle
+*.app
